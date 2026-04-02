@@ -1,6 +1,6 @@
 ## Well, hello there <img src="./handwave.gif" width="30px" height="30px">
 
-My name is Kimani John, a Software Engineer/FullStack Developer/Cross Platform developer.
+My name is Kimani Waweru, a Software Engineer/FullStack Developer/Cross Platform developer.
 
 I'm a curious mind, lifelong learner, tech enthusiast devoted problem solver and I write code as frequently as I can.
 
